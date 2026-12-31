@@ -4,7 +4,7 @@
 // tono: 2 = suena natural, 1 = correcto pero de libro o incompleto, 0 = brusco, confuso o fuera de lugar
 // fin: [final con poca confianza, final normal, final excelente]. {N} = nombre de quien estudia
 const STORIES = [
-{t:"La llegada",lugar:"Aeropuerto de Toronto, 6:40 a. m.",quien:"Oficial Reyes",em:"oficial",prop:"maleta",c:["#123a7c","#0a1c44"],
+{t:"La llegada",lugar:"Aeropuerto de Toronto, 6:40 a. m.",quien:"Oficial Reyes",em:"oficial",prop:"maleta",c:["#9a4a63","#3a1f45"],
 meta:"Pasar el control con calma y decir la verdad",
 n:[
 ["Next! Good morning. Passport, please.","¡Siguiente! Buenos días. Pasaporte, por favor.",[
@@ -29,7 +29,7 @@ n:[
 ["What is the problem?","¿Cuál es el problema?",0,"There's no problem. You can go.","No hay ningún problema. Puede seguir.","Suena a reclamo. Más suave: «Is everything okay?»."]]]],
 fin:["Pasaste, pero la oficial te hizo sudar. Con frases más completas será más fácil.","Pasaste sin problema. Sonaste claro y tranquilo.","La oficial sonrió y te recomendó un café del barrio. Sonaste como quien ya conoce el lugar."]},
 
-{t:"El primer café",lugar:"Cafetería del barrio, 8:15 a. m.",quien:"Sam, barista",em:"barista",prop:"taza",c:["#8a3b1d","#3d1a2c"],
+{t:"El primer café",lugar:"Cafetería del barrio, 8:15 a. m.",quien:"Sam, barista",em:"barista",prop:"taza",c:["#a8552b","#4a2230"],
 meta:"Pedir rápido y caerle bien a Sam",
 n:[
 ["Morning! What can I get for you?","¡Buenas! ¿Qué te sirvo?",[
@@ -54,7 +54,7 @@ n:[
 ["Why?","¿Por qué?",0,"Oh, just… being friendly. Have a good one.","Ah, solo… era por ser amable. Que te vaya bien.","Es small talk, no un interrogatorio. Nadie espera tu historia completa."]]]],
 fin:["Te llevaste el café, pero Sam no sabe si vas a volver.","Buen café y buena charla. Sam ya te reconoce.","Sam dibujó una hoja de arce en tu vaso y te presentó a su jefe. Ya tienes un lugar en el barrio."]},
 
-{t:"El apartamento",lugar:"Un tercer piso con buena luz, 5:30 p. m.",quien:"Linda, la dueña",em:"casera",prop:"llave",c:["#0f6b63","#0b2f47"],
+{t:"El apartamento",lugar:"Un tercer piso con buena luz, 5:30 p. m.",quien:"Linda, la dueña",em:"casera",prop:"llave",c:["#3f7a5c","#1f3a38"],
 meta:"Que Linda te elija entre varios interesados",
 n:[
 ["Hi! Come on in. Sorry about the mess in the hallway.","¡Hola! Sigue. Perdón por el desorden del pasillo.",[
@@ -79,7 +79,7 @@ n:[
 ["Sometimes only.","A veces solamente.",0,"Sometimes? Hmm. I'll have to get back to you.","¿A veces? Mmm. Les tendré que avisar.","Si no fumas, dilo claro. Una respuesta a medias deja dudas."]]]],
 fin:["Linda eligió a la otra pareja. No pasa nada: ya sabes qué decir en la próxima visita.","Linda los llamó al otro día: el apartamento es suyo.","Linda canceló la otra visita y les dejó las llaves antes de lo previsto."]},
 
-{t:"La entrevista",lugar:"Oficina en el centro, 10:00 a. m.",quien:"Rachel, gerente",em:"jefa",prop:"edificio",c:["#5a2fb0","#1f1a5c"],
+{t:"La entrevista",lugar:"Oficina en el centro, 10:00 a. m.",quien:"Rachel, gerente",em:"jefa",prop:"edificio",c:["#6b4bb0","#2d1f55"],
 meta:"Conseguir el trabajo sin fingir ser otro",
 n:[
 ["Hi, {N}! Did you find the place okay?","¡Hola, {N}! ¿Llegaste bien?",[
@@ -104,7 +104,7 @@ n:[
 ["When do I get vacations?","¿Cuándo me dan vacaciones?",0,"Ha… let's take it one step at a time.","Ja… vamos paso a paso.","Es una duda válida, pero para después de la oferta."]]]],
 fin:["No te llamaron esta vez. Repite la escena y prueba otras respuestas: practicar aquí es gratis.","Te llamaron para una segunda entrevista.","Rachel te presentó al equipo ese mismo día. Empiezas el lunes."]},
 
-{t:"El primer día",lugar:"La oficina, 9:02 a. m.",quien:"Marcus, tu compañero",em:"colega",prop:"cohete",c:["#1463c9","#142a66"],
+{t:"El primer día",lugar:"La oficina, 9:02 a. m.",quien:"Marcus, tu compañero",em:"colega",prop:"cohete",c:["#b8652a","#5a2440"],
 meta:"Sobrevivir al primer día y pedir ayuda sin pena",
 n:[
 ["Hey, you must be {N}! I'm Marcus. How's it going?","¡Hola, tú debes ser {N}! Soy Marcus. ¿Cómo va todo?",[
@@ -129,7 +129,7 @@ n:[
 ["No, I brought my food.","No, traje mi comida.",0,"Oh, okay. Maybe next time.","Ah, bueno. Será la próxima.","Suena a que no quieres. Prueba: «I brought lunch, but I'll join you!»."]]]],
 fin:["Fue un día largo y te quedaste con dudas. Mañana pregunta sin miedo.","Buen primer día. Marcus ya te guarda puesto en el almuerzo.","Marcus le dijo a Rachel que contrataron a la persona correcta."]},
 
-{t:"Algo no anda bien",lugar:"Clínica sin cita, 7:20 p. m.",quien:"Dra. Chen",em:"doctora",prop:"hospital",c:["#0c7f8f","#0d2c55"],
+{t:"Algo no anda bien",lugar:"Clínica sin cita, 7:20 p. m.",quien:"Dra. Chen",em:"doctora",prop:"hospital",c:["#2f8077","#1f3547"],
 meta:"Explicar qué sientes para que te entiendan bien",
 n:[
 ["Hi there. So, what brings you in tonight?","Hola. ¿Qué te trae por aquí esta noche?",[
@@ -154,7 +154,7 @@ n:[
 ["Take what?","¿Tomar qué?",0,"Nothing! Take it easy means rest.","¡Nada! «Take it easy» es descansar.","«Take it easy» = tómalo con calma. No es una medicina."]]]],
 fin:["Te atendieron bien, pero saliste con dudas. En salud, pregunta hasta entender.","Todo claro. La doctora entendió qué tenías y qué hacer.","La doctora te felicitó por explicarte tan bien. Sales tranquilo y con un plan."]},
 
-{t:"La calefacción",lugar:"Tu apartamento, −18 °C afuera",quien:"Greg, administrador",em:"tecnico",prop:"frio",c:["#2d6fa8","#0f2342"],
+{t:"La calefacción",lugar:"Tu apartamento, −18 °C afuera",quien:"Greg, administrador",em:"tecnico",prop:"frio",c:["#5a7391","#2b2f4a"],
 meta:"Que lo arreglen hoy, con firmeza y sin pelear",
 n:[
 ["Yeah, this is Greg.","Sí, habla Greg.",[
@@ -179,7 +179,7 @@ n:[
 ["Finally!","¡Por fin!",0,"…You're welcome.","…De nada.","Suena a queja. Un «thanks for sorting this out» cierra mejor."]]]],
 fin:["Pasaste la noche con tres cobijas. La próxima, insiste con datos y pide hora.","Llegaron a las ocho y la calefacción volvió.","Greg te prestó un calentador, llegó en una hora y te dio su número directo."]},
 
-{t:"La cena",lugar:"Casa de Chris, sábado, 6:00 p. m.",quien:"Chris, tu amigo",em:"amigo",prop:"olla",c:["#a3381f","#4a1650"],
+{t:"La cena",lugar:"Casa de Chris, sábado, 6:00 p. m.",quien:"Chris, tu amigo",em:"amigo",prop:"olla",c:["#a8404f","#47204a"],
 meta:"Disfrutar la noche y contar tu historia",
 n:[
 ["Hey, you made it! Come on in!","¡Hola, llegaste! ¡Sigue!",[
